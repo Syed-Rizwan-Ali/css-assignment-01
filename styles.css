@@ -1,0 +1,21 @@
+/* a + e) Main title */
+#main-title {
+  color: blue; /* text color */
+  background-color: hsl(210, 100%, 50%); /* HSL background */
+}
+
+/* c + f) Intro paragraph */
+.intro-paragraph {
+  color: #8A2BE2; /* HEX color (overrides RGB) */
+}
+
+/* b + g) Color box */
+#color-box {
+  background-color: yellow; /* soft yellow */
+  color: coral; /* text color */
+}
+
+/* d) Unstyled paragraph */
+p {
+  background-color: rgba(0, 128, 0, 0.3); /* transparent green */
+}
